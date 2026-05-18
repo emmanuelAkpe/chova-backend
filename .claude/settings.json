@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/kod/Desktop/MEST AFRICA/May/frontend/context/**)"
+    ]
+  }
+}
